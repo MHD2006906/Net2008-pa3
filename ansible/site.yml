@@ -1,0 +1,34 @@
+
+- name: Configure PA3 report server
+  hosts: report
+  tasks:
+    - name: Install nginx
+      ansible.builtin.apt:
+        name: nginx
+        state: present
+
+    - name: Make sure nginx is running
+      ansible.builtin.command:
+        cmd: nginx
+        creates: /run/nginx.pid
+
+    - name: Publish the report webpage
+      ansible.builtin.template:
+        src: index.html.j2
+        dest: /var/www/html/index.html
+        mode: "0644"
+      notify: Reload nginx
+
+
+    - name: Configure nginx for report files
+      ansible.builtin.template:
+        src: report.conf.j2
+        dest: /etc/nginx/sites-available/default
+        mode: "0644"
+      notify: Reload nginx
+
+
+  handlers:
+    - name: Reload nginx
+      ansible.builtin.command:
+        cmd: nginx -s reload
