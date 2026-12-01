@@ -1,6 +1,17 @@
 #!/bin/bash
 
+#!/bin/bash
+
 cd "$(dirname "$0")"
+
+if [ "$1" = "destroy" ]; then
+    echo "Destroying PA3 infrastructure..."
+    cd infra
+    terraform destroy -auto-approve
+    cd ..
+    echo "PA3 cleanup completed!"
+    exit 0
+fi
 
 echo "Starting PA3..."
 
