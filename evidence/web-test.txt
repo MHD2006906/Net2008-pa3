@@ -1,0 +1,21 @@
+HTTP/1.1 200 OK
+Server: nginx/1.22.1
+Date: Tue, 01 Dec 2026 23:35:37 GMT
+Content-Type: text/html
+Content-Length: 172
+Last-Modified: Tue, 01 Dec 2026 23:10:55 GMT
+Connection: keep-alive
+ETag: "6b0f53ff-ac"
+Accept-Ranges: bytes
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PA3 Report</title>
+</head>
+<body>
+    <h1>PA3 Report</h1>
+    <p>Student ID: 5495</p>
+    <p>Total Requests: 40</p>
+</body>
+</html>

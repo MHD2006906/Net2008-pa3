@@ -1,0 +1,27 @@
+HTTP/1.1 200 OK
+Server: nginx/1.22.1
+Date: Tue, 01 Dec 2026 23:36:17 GMT
+Content-Type: text/xml
+Content-Length: 471
+Last-Modified: Tue, 01 Dec 2026 22:36:15 GMT
+Connection: keep-alive
+ETag: "6b0f4bdf-1d7"
+Accept-Ranges: bytes
+
+<summary>
+  <total_requests>40</total_requests>
+  <malformed>3</malformed>
+  <status_classes>
+    <class name="2xx">20</class>
+    <class name="3xx">5</class>
+    <class name="4xx">5</class>
+    <class name="5xx">10</class>
+  </status_classes>
+  <top_paths>
+    <path count="11">/login</path>
+    <path count="8">/index.html</path>
+    <path count="7">/api/devices</path>
+  </top_paths>
+  <total_bytes>174930</total_bytes>
+  <unique_clients>9</unique_clients>
+</summary>
