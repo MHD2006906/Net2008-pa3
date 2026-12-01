@@ -1,1 +1,1 @@
-Report validation completed successfully.
+Report validation completed.
