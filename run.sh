@@ -1,7 +1,5 @@
 #!/bin/bash
 
-#!/bin/bash
-
 cd "$(dirname "$0")"
 
 if [ "$1" = "destroy" ]; then
